@@ -7,6 +7,17 @@ interface WorkflowsSectionProps {
   onJumpToProduct: (productId: string) => void;
 }
 
+const SHORT_LABELS: Record<string, string> = {
+  'offline-pdf-image-toolkit': 'PDF Toolkit',
+  'docktray-offline-shelf': 'DockTray',
+  'markcast-offline': 'MarkCast',
+  'snaptext-offline-ocr': 'SnapText',
+  'quickfill-offline': 'QuickFill',
+  'idsheet-offline': 'IDSheet',
+  snappolish: 'SnapPolish',
+  coinpulse: 'CoinPulse',
+};
+
 const PAIRINGS = [
   {
     id: 'present-record',
@@ -99,7 +110,7 @@ export const WorkflowsSection: React.FC<WorkflowsSectionProps> = ({
                     onClick={() => onJumpToProduct(p.id)}
                     className="inline-flex items-center gap-1 rounded-lg bg-slate-100/90 px-2.5 py-1 text-[11px] font-semibold text-slate-700 transition-colors hover:text-[var(--accent)] dark:bg-slate-800 dark:text-slate-200"
                   >
-                    <span>{p.name.split(' ')[0]}</span>
+                    <span>{SHORT_LABELS[p.id] ?? p.name.split(' ')[0]}</span>
                     <ArrowRight className="h-3 w-3" />
                   </button>
                 ))}

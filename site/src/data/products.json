@@ -162,9 +162,15 @@
     "statusLabel": "Coming Soon",
     "priceLabel": "$4.99 planned • 7-Day Trial",
     "isFree": false,
-    "logo": null,
-    "thumb": null,
-    "screenshots": [],
+    "logo": "./media/markcast-offline/logo.webp",
+    "thumb": "./media/markcast-offline/thumb-01.webp",
+    "screenshots": [
+      { "src": "./media/markcast-offline/shot-01.webp", "alt": "MarkCast Offline live annotation in light mode" },
+      { "src": "./media/markcast-offline/shot-02.webp", "alt": "MarkCast Offline whiteboard deck view" },
+      { "src": "./media/markcast-offline/shot-03.webp", "alt": "MarkCast Offline spotlight and timer controls" },
+      { "src": "./media/markcast-offline/shot-04.webp", "alt": "MarkCast Offline appearance settings" },
+      { "src": "./media/markcast-offline/shot-05.webp", "alt": "MarkCast Offline shortcuts and quick guide" }
+    ],
     "highlights": ["Local Markdown studio", "Presentation mode", "Offline exports"],
     "storeNote": "Partner Center draft reserved (9PN3NF6L5R0G) — not yet submitted.",
     "ids": {
