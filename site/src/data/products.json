@@ -120,13 +120,13 @@
     "isFree": true,
     "icon": "snaptext",
     "highlights": ["On-device OCR snip overlay", "Local extraction history", "Zero page data uploaded"],
-    "storeNote": "Confirm public Chrome/Edge listing URLs before announcing if still in review",
+    "storeNote": "Chrome Web Store listing verified live; Edge Add-ons URL pending verification",
     "ids": {
       "chromeWebStoreId": "gmmmlgofdajbdkldidpjigkgacomdgch",
       "edgeAddonsId": "0RDCKDLTTP4C"
     },
     "links": {
-      "chromeWebStore": null,
+      "chromeWebStore": "https://chromewebstore.google.com/detail/snaptext-offline-ocr/gmmmlgofdajbdkldidpjigkgacomdgch",
       "edgeAddons": null,
       "gist": "https://gist.github.com/LumoraNex/fc1da62a70b96f6d2b85d84499729c5c"
     }

@@ -41,13 +41,21 @@ def atomic_save_schedule(path: Path, data: list[dict]) -> None:
 
 
 def copy_to_clipboard(text: str) -> bool:
-    """Copy text to Windows clipboard using clip or PowerShell Set-Clipboard."""
+    """Copy Unicode/UTF-8 text (including Bangla) cleanly to the Windows clipboard."""
     if os.name != "nt":
         return False
+    tmp_path: str | None = None
     try:
+        fd, tmp_path = tempfile.mkstemp(prefix=".lumoranex-clip-", suffix=".txt")
+        with os.fdopen(fd, "w", encoding="utf-8", newline="") as fh:
+            fh.write(text)
+        ps_path = tmp_path.replace("'", "''")
+        ps_cmd = (
+            f"Get-Content -LiteralPath '{ps_path}' -Raw -Encoding UTF8 "
+            "| Set-Clipboard"
+        )
         subprocess.run(
-            ["clip"],
-            input=text.encode("utf-16-le"),
+            ["powershell", "-NoProfile", "-Command", ps_cmd],
             check=True,
             stdout=subprocess.DEVNULL,
             stderr=subprocess.DEVNULL,
@@ -55,10 +63,16 @@ def copy_to_clipboard(text: str) -> bool:
         return True
     except Exception:
         pass
+    finally:
+        if tmp_path and os.path.exists(tmp_path):
+            try:
+                os.unlink(tmp_path)
+            except OSError:
+                pass
     try:
         subprocess.run(
-            ["powershell", "-NoProfile", "-Command", "Set-Clipboard -Value ([Console]::In.ReadToEnd())"],
-            input=text.encode("utf-8"),
+            ["clip"],
+            input=text.encode("utf-16-le"),
             check=True,
             stdout=subprocess.DEVNULL,
             stderr=subprocess.DEVNULL,
@@ -187,6 +201,11 @@ def main(argv: list[str] | None = None) -> int:
             f"{entry['product']}: {entry['headline']} (copy ready in clipboard)",
         )
 
+    if hasattr(sys.stdout, "reconfigure"):
+        try:
+            sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+        except Exception:
+            pass
     print(format_markdown_card(entry, copied=copied))
     if args.mark_done:
         print(f"Updated {args.schedule}: marked {args.date} as posted: true.")
