@@ -2,18 +2,26 @@ export type ProductStatus = 'live' | 'in-review' | 'launching-soon';
 
 export type PlatformCategory = 'windows' | 'extension';
 
-export type FilterKey = 'all' | 'windows' | 'extension' | 'free';
+export type FilterKey = 'all' | 'windows' | 'extension' | 'free' | 'live';
 
-export interface ProductLinks {
-  microsoftStore?: string | null;
-  chromeWebStore?: string | null;
-  edgeAddons?: string | null;
-  gist?: string | null;
+export type AccentKey = 'blue' | 'green' | 'orange';
+
+export interface ProductScreenshot {
+  src: string;
+  alt: string;
+}
+
+export interface ProductStoreUrls {
+  microsoftStore: string | null;
+  chromeWebStore: string | null;
+  edgeAddons: string | null;
 }
 
 export interface ProductIds {
+  microsoftStoreId?: string;
   chromeWebStoreId?: string;
   edgeAddonsId?: string;
+  edgePartnerId?: string;
 }
 
 export interface Product {
@@ -27,17 +35,12 @@ export interface Product {
   statusLabel: string;
   priceLabel: string;
   isFree: boolean;
-  icon:
-    | 'coinpulse'
-    | 'pdf'
-    | 'snappolish'
-    | 'idsheet'
-    | 'docktray'
-    | 'markcast'
-    | 'snaptext'
-    | 'quickfill';
+  logo: string | null;
+  thumb: string | null;
+  screenshots: ProductScreenshot[];
   highlights: string[];
   storeNote?: string;
   ids?: ProductIds;
-  links: ProductLinks;
+  storeUrls: ProductStoreUrls;
+  privacyUrl: string | null;
 }

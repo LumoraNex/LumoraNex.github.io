@@ -6,15 +6,57 @@ import products from './products.json';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
-const ROOT_DIR = path.resolve(__dirname, '..', '..', '..');
+const SITE_DIR = path.resolve(__dirname, '..', '..');
+const ROOT_DIR = path.resolve(SITE_DIR, '..');
+const PUBLIC_DIR = path.join(SITE_DIR, 'public');
 
-describe('LumoraNex catalog & promo schedule', () => {
-  it('contains all 8 products with valid statuses', () => {
+describe('LumoraNex catalog, media & promo schedule', () => {
+  it('contains 8 unique products with valid statuses and HTTPS links', () => {
     expect(products).toHaveLength(8);
+    const seenIds = new Set<string>();
     const validStatuses = new Set(['live', 'in-review', 'launching-soon']);
+
     for (const p of products) {
+      expect(seenIds.has(p.id)).toBe(false);
+      seenIds.add(p.id);
       expect(validStatuses.has(p.status)).toBe(true);
       expect(p.name.trim().length).toBeGreaterThan(0);
+
+      for (const url of [
+        p.storeUrls.microsoftStore,
+        p.storeUrls.chromeWebStore,
+        p.storeUrls.edgeAddons,
+        p.privacyUrl,
+      ]) {
+        if (url !== null) {
+          expect(url.startsWith('https://')).toBe(true);
+          expect(url.includes('/empty-title/')).toBe(false);
+        }
+      }
+    }
+  });
+
+  it('verifies every referenced logo, thumb, and screenshot exists in site/public', () => {
+    for (const p of products) {
+      if (p.logo) {
+        const rel = p.logo.replace(/^\.\//, '');
+        expect(fs.existsSync(path.join(PUBLIC_DIR, rel)), `Missing logo: ${rel}`).toBe(true);
+      }
+      if (p.thumb) {
+        const rel = p.thumb.replace(/^\.\//, '');
+        expect(fs.existsSync(path.join(PUBLIC_DIR, rel)), `Missing thumb: ${rel}`).toBe(true);
+      }
+      for (const shot of p.screenshots) {
+        const rel = shot.src.replace(/^\.\//, '');
+        expect(fs.existsSync(path.join(PUBLIC_DIR, rel)), `Missing shot: ${rel}`).toBe(true);
+        expect(shot.alt.trim().length).toBeGreaterThan(0);
+      }
+    }
+  });
+
+  it('includes favicon and OG brand assets in site/public', () => {
+    for (const name of ['favicon.svg', 'favicon.ico', 'apple-touch-icon.png', 'og-image.png']) {
+      expect(fs.existsSync(path.join(PUBLIC_DIR, name)), `Missing ${name}`).toBe(true);
     }
   });
 

@@ -3,19 +3,31 @@
     "id": "coinpulse",
     "name": "CoinPulse",
     "tagline": "Local-first market & portfolio pulse",
-    "description": "Track your crypto watchlists, allocations, and local notes inside a fast Windows 11 desktop workspace with zero account lock-in.",
+    "description": "Track crypto watchlists, allocations, price alerts, and local notes inside a fast Windows 11 desktop workspace with zero account lock-in.",
     "platform": "windows",
     "platformLabel": "Windows 11",
     "status": "live",
-    "statusLabel": "Live • Microsoft Store",
+    "statusLabel": "Live",
     "priceLabel": "Microsoft Store",
     "isFree": false,
-    "icon": "coinpulse",
-    "highlights": ["Offline portfolio snapshots", "Clean dark/light dashboard", "No account required"],
-    "storeNote": "Add confirmed Microsoft Store URL to links.microsoftStore",
-    "links": {
-      "microsoftStore": null
-    }
+    "logo": "./media/coinpulse/logo.webp",
+    "thumb": "./media/coinpulse/thumb-01.webp",
+    "screenshots": [
+      { "src": "./media/coinpulse/shot-01.webp", "alt": "CoinPulse local portfolio overview" },
+      { "src": "./media/coinpulse/shot-02.webp", "alt": "CoinPulse price chart view" },
+      { "src": "./media/coinpulse/shot-03.webp", "alt": "CoinPulse watchlist tracker" },
+      { "src": "./media/coinpulse/shot-04.webp", "alt": "CoinPulse local price alerts" }
+    ],
+    "highlights": ["Offline portfolio snapshots", "Watchlists & alerts", "No account required"],
+    "ids": {
+      "microsoftStoreId": "9NHCQN96ZMP3"
+    },
+    "storeUrls": {
+      "microsoftStore": "https://apps.microsoft.com/detail/9NHCQN96ZMP3",
+      "chromeWebStore": null,
+      "edgeAddons": null
+    },
+    "privacyUrl": "https://gist.github.com/LumoraNex/2e4d48fa2893fdf8c2d3513bc28196f5"
   },
   {
     "id": "offline-pdf-image-toolkit",
@@ -25,33 +37,59 @@
     "platform": "windows",
     "platformLabel": "Windows 11",
     "status": "live",
-    "statusLabel": "Live • Microsoft Store",
+    "statusLabel": "Live",
     "priceLabel": "Microsoft Store",
     "isFree": false,
-    "icon": "pdf",
-    "highlights": ["Merge & split PDFs offline", "Shrink large PDFs fast", "Batch image conversion"],
-    "storeNote": "Add confirmed Microsoft Store URL to links.microsoftStore",
-    "links": {
-      "microsoftStore": null
-    }
+    "logo": "./media/offline-pdf-image-toolkit/logo.webp",
+    "thumb": "./media/offline-pdf-image-toolkit/thumb-01.webp",
+    "screenshots": [
+      { "src": "./media/offline-pdf-image-toolkit/shot-01.webp", "alt": "Offline PDF & Image Toolkit dashboard" },
+      { "src": "./media/offline-pdf-image-toolkit/shot-02.webp", "alt": "Merge PDFs locally" },
+      { "src": "./media/offline-pdf-image-toolkit/shot-03.webp", "alt": "Split PDF pages offline" },
+      { "src": "./media/offline-pdf-image-toolkit/shot-04.webp", "alt": "Compress PDF file size" },
+      { "src": "./media/offline-pdf-image-toolkit/shot-05.webp", "alt": "Bulk image converter" }
+    ],
+    "highlights": ["Merge & split PDFs", "Fast local compression", "Batch image converter"],
+    "ids": {
+      "microsoftStoreId": "9P2MNS0PL16N"
+    },
+    "storeUrls": {
+      "microsoftStore": "https://apps.microsoft.com/detail/9P2MNS0PL16N",
+      "chromeWebStore": null,
+      "edgeAddons": null
+    },
+    "privacyUrl": "https://gist.github.com/LumoraNex/6bed0ed6275602c4b558c51dea9e6738"
   },
   {
     "id": "snappolish",
     "name": "SnapPolish",
-    "tagline": "Clean screenshots & studio frames in seconds",
-    "description": "Turn raw captures into polished product mockups and presentation-ready graphics locally with crisp padding, shadows, and exports.",
+    "tagline": "100% offline screenshot beautifier",
+    "description": "Turn raw captures into studio-clean product graphics with privacy blur, step badges, window frames, and 2x PNG/WebP exports locally.",
     "platform": "windows",
     "platformLabel": "Windows 11",
     "status": "live",
-    "statusLabel": "Live • Microsoft Store",
-    "priceLabel": "Microsoft Store",
+    "statusLabel": "Live",
+    "priceLabel": "599.00৳ • Free Trial",
     "isFree": false,
-    "icon": "snappolish",
-    "highlights": ["Instant background framing", "High-DPI PNG export", "Zero watermark or upload"],
-    "storeNote": "Add confirmed Microsoft Store URL to links.microsoftStore",
-    "links": {
-      "microsoftStore": null
-    }
+    "logo": "./media/snappolish/logo.webp",
+    "thumb": "./media/snappolish/thumb-01.webp",
+    "screenshots": [
+      { "src": "./media/snappolish/shot-01.webp", "alt": "SnapPolish screenshot beautifier workspace" },
+      { "src": "./media/snappolish/shot-02.webp", "alt": "SnapPolish privacy blur and annotations" },
+      { "src": "./media/snappolish/shot-03.webp", "alt": "SnapPolish step badges and callouts" },
+      { "src": "./media/snappolish/shot-04.webp", "alt": "SnapPolish window frames and gradients" },
+      { "src": "./media/snappolish/shot-05.webp", "alt": "SnapPolish 2x PNG and WebP export" }
+    ],
+    "highlights": ["Privacy blur & badges", "Window frames", "2x PNG/WebP export"],
+    "ids": {
+      "microsoftStoreId": "9NH258Q230K8"
+    },
+    "storeUrls": {
+      "microsoftStore": "https://apps.microsoft.com/detail/9NH258Q230K8",
+      "chromeWebStore": null,
+      "edgeAddons": null
+    },
+    "privacyUrl": "https://gist.github.com/LumoraNex/818ea902e110e17ee661c0a875d65ee3"
   },
   {
     "id": "idsheet-offline",
@@ -61,15 +99,27 @@
     "platform": "windows",
     "platformLabel": "Windows 11",
     "status": "live",
-    "statusLabel": "Live • Microsoft Store",
+    "statusLabel": "Live",
     "priceLabel": "599.00৳ • Free Trial",
     "isFree": false,
-    "icon": "idsheet",
-    "highlights": ["Front/back ID print sheets", "ICAO passport photo grid", "Exact-KB portal export"],
-    "storeNote": "Add confirmed Microsoft Store URL to links.microsoftStore",
-    "links": {
-      "microsoftStore": null
-    }
+    "logo": "./media/idsheet-offline/logo.webp",
+    "thumb": "./media/idsheet-offline/thumb-01.webp",
+    "screenshots": [
+      { "src": "./media/idsheet-offline/shot-01.webp", "alt": "IDSheet Offline A4 ID card print sheet" },
+      { "src": "./media/idsheet-offline/shot-02.webp", "alt": "ID card crop and enhance editor" },
+      { "src": "./media/idsheet-offline/shot-03.webp", "alt": "ICAO passport photo grid layout" },
+      { "src": "./media/idsheet-offline/shot-04.webp", "alt": "Exact-KB portal JPEG export" }
+    ],
+    "highlights": ["A4 ID print sheets", "ICAO passport grid", "Exact-KB export"],
+    "ids": {
+      "microsoftStoreId": "9P5W1BCJRTNQ"
+    },
+    "storeUrls": {
+      "microsoftStore": "https://apps.microsoft.com/detail/9P5W1BCJRTNQ",
+      "chromeWebStore": null,
+      "edgeAddons": null
+    },
+    "privacyUrl": "https://gist.github.com/LumoraNex/e3082173dcf76393f8c4673d76ef0769"
   },
   {
     "id": "docktray-offline-shelf",
@@ -78,16 +128,28 @@
     "description": "Keep frequently used files, snippets, and pinned folders docked subtly at your screen edge for one-click access while multitasking.",
     "platform": "windows",
     "platformLabel": "Windows 11",
-    "status": "launching-soon",
-    "statusLabel": "Launching Soon",
-    "priceLabel": "$4.99 planned • 7-day trial",
+    "status": "live",
+    "statusLabel": "Live",
+    "priceLabel": "Microsoft Store",
     "isFree": false,
-    "icon": "docktray",
-    "highlights": ["Edge-dock floating shelf", "Pinned quick access", "One-click file actions"],
-    "storeNote": "Microsoft Store submission upcoming — update status & URL when live",
-    "links": {
-      "microsoftStore": null
-    }
+    "logo": "./media/docktray-offline-shelf/logo.webp",
+    "thumb": "./media/docktray-offline-shelf/thumb-01.webp",
+    "screenshots": [
+      { "src": "./media/docktray-offline-shelf/shot-01.webp", "alt": "DockTray floating shelf active on screen edge" },
+      { "src": "./media/docktray-offline-shelf/shot-02.webp", "alt": "DockTray pinned quick access items" },
+      { "src": "./media/docktray-offline-shelf/shot-03.webp", "alt": "DockTray one-click file actions" },
+      { "src": "./media/docktray-offline-shelf/shot-04.webp", "alt": "DockTray edge-dock settings" }
+    ],
+    "highlights": ["Edge-dock shelf", "Pinned quick access", "One-click actions"],
+    "ids": {
+      "microsoftStoreId": "9N9CHLR8SL4K"
+    },
+    "storeUrls": {
+      "microsoftStore": "https://apps.microsoft.com/detail/9N9CHLR8SL4K",
+      "chromeWebStore": null,
+      "edgeAddons": null
+    },
+    "privacyUrl": "https://gist.github.com/LumoraNex/8ffc4c302f78c236a9fd399f5bb1ed89"
   },
   {
     "id": "markcast-offline",
@@ -97,62 +159,89 @@
     "platform": "windows",
     "platformLabel": "Windows 11",
     "status": "launching-soon",
-    "statusLabel": "Launching Soon",
-    "priceLabel": "$4.99 planned • 7-day trial",
+    "statusLabel": "Coming Soon",
+    "priceLabel": "$4.99 planned • 7-Day Trial",
     "isFree": false,
-    "icon": "markcast",
-    "highlights": ["Local Markdown workspace", "Clean presentation mode", "Offline export workflows"],
-    "storeNote": "Microsoft Store submission upcoming — update status & URL when live",
-    "links": {
-      "microsoftStore": null
-    }
+    "logo": null,
+    "thumb": null,
+    "screenshots": [],
+    "highlights": ["Local Markdown studio", "Presentation mode", "Offline exports"],
+    "storeNote": "Partner Center draft reserved (9PN3NF6L5R0G) — not yet submitted.",
+    "ids": {
+      "microsoftStoreId": "9PN3NF6L5R0G"
+    },
+    "storeUrls": {
+      "microsoftStore": null,
+      "chromeWebStore": null,
+      "edgeAddons": null
+    },
+    "privacyUrl": "https://gist.github.com/LumoraNex/7c8a6c5bd74f49c2e906c200a103e974"
   },
   {
     "id": "snaptext-offline-ocr",
     "name": "SnapText Offline OCR",
     "tagline": "Snip & extract text directly in your browser",
-    "description": "Capture any region on a web page or PDF preview and copy clean text using offline OCR — complete with light/dark popup history.",
+    "description": "Capture any region on a web page, video frame, or PDF preview and copy clean text using offline OCR — complete with light/dark popup history.",
     "platform": "extension",
     "platformLabel": "Chrome & Edge",
     "status": "live",
-    "statusLabel": "Free Extension",
+    "statusLabel": "Live • Chrome",
     "priceLabel": "Free",
     "isFree": true,
-    "icon": "snaptext",
-    "highlights": ["On-device OCR snip overlay", "Local extraction history", "Zero page data uploaded"],
-    "storeNote": "Chrome Web Store listing verified live; Edge Add-ons URL pending verification",
+    "logo": "./media/snaptext-offline-ocr/logo.webp",
+    "thumb": "./media/snaptext-offline-ocr/thumb-01.webp",
+    "screenshots": [
+      { "src": "./media/snaptext-offline-ocr/shot-01.webp", "alt": "SnapText OCR snip overlay demo" },
+      { "src": "./media/snaptext-offline-ocr/shot-02.webp", "alt": "SnapText popup extraction history in dark mode" },
+      { "src": "./media/snaptext-offline-ocr/shot-03.webp", "alt": "SnapText light mode and capture options" },
+      { "src": "./media/snaptext-offline-ocr/shot-04.webp", "alt": "SnapText offline help guide" }
+    ],
+    "highlights": ["On-device OCR snip", "Local history log", "Zero uploads"],
+    "storeNote": "Edge Add-ons listing currently In review (55c556fd-137e-45e5-9f5a-9188dac15467).",
     "ids": {
       "chromeWebStoreId": "gmmmlgofdajbdkldidpjigkgacomdgch",
-      "edgeAddonsId": "0RDCKDLTTP4C"
+      "edgeAddonsId": "0RDCKDLTTP4C",
+      "edgePartnerId": "55c556fd-137e-45e5-9f5a-9188dac15467"
     },
-    "links": {
+    "storeUrls": {
+      "microsoftStore": null,
       "chromeWebStore": "https://chromewebstore.google.com/detail/snaptext-offline-ocr/gmmmlgofdajbdkldidpjigkgacomdgch",
-      "edgeAddons": null,
-      "gist": "https://gist.github.com/LumoraNex/fc1da62a70b96f6d2b85d84499729c5c"
-    }
+      "edgeAddons": null
+    },
+    "privacyUrl": "https://gist.github.com/LumoraNex/fc1da62a70b96f6d2b85d84499729c5c"
   },
   {
     "id": "quickfill-offline",
     "name": "QuickFill Offline",
     "tagline": "Private local form autofill & text snippets",
-    "description": "Fill repetitive browser forms and insert saved templates in one click using encrypted local browser storage — never synced to third-party servers.",
+    "description": "Fill repetitive browser forms and insert saved templates in one click using local browser storage — never synced to third-party servers.",
     "platform": "extension",
     "platformLabel": "Chrome & Edge",
     "status": "live",
-    "statusLabel": "Free Extension",
+    "statusLabel": "Live • Edge",
     "priceLabel": "Free",
     "isFree": true,
-    "icon": "quickfill",
-    "highlights": ["100% local browser storage", "Reusable form profiles", "Instant one-click fill"],
-    "storeNote": "Confirm public Chrome/Edge listing URLs before announcing if still in review",
+    "logo": "./media/quickfill-offline/logo.webp",
+    "thumb": "./media/quickfill-offline/thumb-01.webp",
+    "screenshots": [
+      { "src": "./media/quickfill-offline/shot-01.webp", "alt": "QuickFill Offline form autofill popup" },
+      { "src": "./media/quickfill-offline/shot-02.webp", "alt": "QuickFill Offline saved profiles manager" },
+      { "src": "./media/quickfill-offline/shot-03.webp", "alt": "QuickFill Offline instant one-click fill" },
+      { "src": "./media/quickfill-offline/shot-04.webp", "alt": "QuickFill Offline field mapping settings" },
+      { "src": "./media/quickfill-offline/shot-05.webp", "alt": "QuickFill Offline local-only privacy overview" }
+    ],
+    "highlights": ["Local browser storage", "Reusable profiles", "One-click autofill"],
+    "storeNote": "Chrome Web Store listing pending publication; live on Microsoft Edge Add-ons.",
     "ids": {
       "chromeWebStoreId": "lidllaneaejlciphblackdhagkmoegne",
-      "edgeAddonsId": "0RDCK9R6TPXLCRX"
+      "edgeAddonsId": "0RDCK9R6TPXLCRX",
+      "edgePartnerId": "f7150995-de51-41d5-989c-60291c859598"
     },
-    "links": {
+    "storeUrls": {
+      "microsoftStore": null,
       "chromeWebStore": null,
-      "edgeAddons": null,
-      "gist": "https://gist.github.com/LumoraNex/480ced337ff2bc411ab1c9cd035ffb8f"
-    }
+      "edgeAddons": "https://microsoftedge.microsoft.com/addons/detail/quickfill-offline/filmkmcpmlohnodnbmjajgcegcjamlkf"
+    },
+    "privacyUrl": "https://gist.github.com/LumoraNex/480ced337ff2bc411ab1c9cd035ffb8f"
   }
 ]

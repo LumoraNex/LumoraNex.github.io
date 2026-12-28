@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="LumoraNex">
+  <defs>
+    <linearGradient id="ln-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#0369A1" />
+    </linearGradient>
+  </defs>
+  <rect x="5" y="5" width="118" height="118" rx="30" fill="url(#ln-grad)" stroke="#0C2340" stroke-opacity="0.65" stroke-width="3" />
+  <polygon points="69,28 97,56 69,84 41,56" fill="#BAE6FD" fill-opacity="0.34" />
+  <rect x="37" y="32" width="15" height="63" rx="4" fill="#FFFFFF" />
+  <rect x="37" y="80" width="55" height="15" rx="4" fill="#FFFFFF" />
+  <circle cx="80" cy="49" r="9" fill="#E0F2FE" />
+</svg>
