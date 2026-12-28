@@ -5,36 +5,38 @@
 
 ---
 
-## 1. Buffer Free Status (Tab 41 — All Batch 1 Saved as Drafts)
+## 1. YouTube Shorts — ALL 3 SCHEDULED (`@lumoranex`)
 
-- **Plan:** Buffer **Free** (`3/3` channels connected, TZ `Asia/Dhaka`)
-- **Total Drafts Loaded:** **21 Drafts** (`0` errors, `0` `Tags` errors, UTF-8 BOM verified)
-  - **`Virtual Tech` (Facebook Page):** **`Drafts 2 posts`** (`Queue 0`, `Sent 0`) — `2026-12-31 10:00` (`IDSheet Offline`, `599.00৳` clean) & `2027-01-06 10:00` (`Offline PDF & Image Toolkit`)
-  - **`MAHFUZUR RAHMAN Shanto` (LinkedIn Personal):** **`Drafts 9 posts`** (`Queue 0`, `Sent 0`) — `2026-12-29 .. 2027-01-11` (`og-image.png` previews verified)
-  - **`mahfuzvirtual` (X):** **`Drafts 10 posts`** (`Queue 0`, `Sent 0`) — `2026-12-29 .. 2027-01-10`
-- **Hold for after Day 1 posts (`10:00 AM`):** `promo/buffer-batches/x-batch1-days01-14-part2.csv` (`1` row, `2027-01-11`) — keeps X cleanly inside Buffer Free's 10-slot queue cap.
-- **Day 4 Bangla + English `IDSheet Offline` post:** Staged in `Virtual Tech` Create Post composer — **`ফটোকপি`**, **`599.00৳`**, bullets, and em-dash verified cleanly (tap `Space` + `Backspace` inside composer to enable `Save Draft` / `Schedule Post`).
+| Day | Scheduled (`Asia/Dhaka +06:00`) | Product | Status | URL |
+|---|---|---|---|---|
+| **Day 2** | `2026-12-30 19:00` | `SnapText Offline OCR` | **✅ Scheduled** (`0:17`, no issues) | `https://youtube.com/shorts/TNvKWlCLzXY` |
+| **Day 15** | `2027-01-12 19:00` | `DockTray Offline Shelf` | **✅ Scheduled** (`0:34`, 16:9, no issues) | `https://youtu.be/WEjszK3b9Ek` |
+| **Day 17** | `2027-01-14 19:00` | `MarkCast Offline` | **✅ Scheduled** (`0:19`, no issues) | `https://youtube.com/shorts/JbmSRLE-PAM` |
+
+- Metadata pack stored at `promo/youtube-shorts-metadata.md` (`no <all_urls>` updated to `no broad all-site access`).
 
 ---
 
-## 2. Live Profile Verification
+## 2. Buffer Free — ALL 3 CHANNELS LOADED (22 Drafts Total)
+
+- **Plan:** Buffer **Free** (`3/3` channels connected, TZ `Asia/Dhaka`, **0 errors / 0 `Tags` errors**)
+  - **`Virtual Tech` (Facebook Page):** **`Drafts 3 posts`** (`Queue 0`, `Sent 0`) — `Dec 31` (`IDSheet Offline`, `599.00৳`), `Jan 6` (`Offline PDF & Image Toolkit`), + Day 4 Bangla + English **`IDSheet Offline`** (`ফটোকপি`, `599.00৳`)
+  - **`MAHFUZUR RAHMAN Shanto` (LinkedIn Personal):** **`Drafts 9 posts`** (`Queue 0`, `Sent 0`) — `2026-12-29 .. 2027-01-11` (`og-image.png` previews verified)
+  - **`mahfuzvirtual` (X):** **`Drafts 10 posts`** (`Queue 0`, `Sent 0`) — `2026-12-29 .. 2027-01-10`
+- **Hold for after Day 1 posts (`10:00 AM`):** `promo/buffer-batches/x-batch1-days01-14-part2.csv` (`1` row, `2027-01-11`).
+- **Batch 2 Refill Date:** **Monday, Jan 11, 2027** (`2027-01-12 .. 2027-01-27`).
+
+---
+
+## 3. Live Profile Status
 
 | Platform | URL / Handle | Status | Notes |
 |---|---|---|---|
-| **YouTube** | `https://www.youtube.com/@lumoranex` | **✅ Clean & Live** | Name `LumoraNex`, `@lumoranex` locked, avatar/banner/description/link/email live. |
-| **X** | `https://x.com/mahfuzvirtual` | **✅ Clean & Live** | Name `LumoraNex`, avatar, bio, and `lumoranex.github.io` live. |
-| **Facebook Page** (`Virtual Tech`) | `https://www.facebook.com/profile.php?id=101327762885894` | **✅ Clean & Live** | Category fixed: **`Computer Company · Software`** (replaced `Grocery Store`), cover, avatar, bio, link, and `mahfuzvirtual@gmail.com` live. |
-| **LinkedIn** | `https://www.linkedin.com/in/mahfuzur-rahman-shanto-6a5205459/` | **⏸ Tabs 35/39 signed out / onboarding** | Connected in Buffer with 9 Drafts saved. |
-| **Instagram** (`@mahfuzvirtual`) | — | **Personal Untouched** | Tab 40 closed. |
-
----
-
-## 3. Ready YouTube Shorts & Metadata (`promo/youtube-shorts-metadata.md`)
-
-- **Tab 37 (YouTube Studio `@lumoranex`):** Upload dropzone ready for Short #1:
-  1. **Day 2 (`2026-12-30 19:00`):** `D:\LumoraNexHub\promo\videos\snaptext-offline-ocr-teaser.mp4` (`705 KB`)
-  2. **Day 15 (`2027-01-12 19:00`):** `D:\DockTray Offline\store-assets\demo-walkthrough.mp4`
-  3. **Day 17 (`2027-01-14 19:00`):** `D:\LumoraNexHub\promo\videos\markcast-offline-demo.mp4` (`822 KB`)
+| **YouTube** | `https://www.youtube.com/@lumoranex` | **✅ Live** | Name `LumoraNex`, `@lumoranex` locked, avatar/banner/description/link/email live. |
+| **X** | `https://x.com/mahfuzvirtual` | **✅ Live** | Name `LumoraNex`, avatar, bio, and `lumoranex.github.io` live. |
+| **Facebook Page** (`Virtual Tech`) | `https://www.facebook.com/profile.php?id=101327762885894` | **✅ Live** | Category updated to **`Computer Company · Software`** (removed `Grocery Store`), cover, avatar, bio, link, and `mahfuzvirtual@gmail.com` live. |
+| **LinkedIn** | `https://www.linkedin.com/in/mahfuzur-rahman-shanto-6a5205459/` | **⏸ Tabs 35/39 onboarding** | Connected in Buffer with **9 Drafts** saved. |
+| **Instagram** (`@mahfuzvirtual`) | — | **Personal Untouched** | Left personal. |
 
 ---
 
@@ -42,9 +44,8 @@
 
 - **Daily Toast:** `LumoraNexDailyPromo` registered daily at **`09:30 AM`** local time.
 - **Reddit Drafts (manual only):** `promo/reddit-drafts.md` (Day 3 `SnapText`, Day 9 `QuickFill`).
-- **Buffer Batch 2 Refill Date:** **Monday, Jan 11, 2027**.
 - **Missing (Office PC only):** `D:\QuickFillOffline\store-assets\quickfill-offline-demo.mp4` + `v1.0.1` icon update.
 - **Pending Store-Link Flips:**
-  - `MarkCast Offline`: MS Store **`9PN3NF6L5R0G`** (checked `2026-12-29` — still in certification)
+  - `MarkCast Offline`: MS Store **`9PN3NF6L5R0G`** (`In certification`, auto-publish enabled)
   - `SnapText Offline OCR`: Edge Add-ons **`0RDCKDLTTP4C`** / `55c556fd-137e-45e5-9f5a-9188dac15467` (`In review`)
   - `QuickFill Offline`: Chrome Web Store **`lidllaneaejlciphblackdhagkmoegne`** (`Pending review`, `v1.0.0`, `28 Dec 2026`)

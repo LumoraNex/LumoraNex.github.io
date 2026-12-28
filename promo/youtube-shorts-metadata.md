@@ -27,7 +27,7 @@
   • Press Alt+Shift+S (or click the toolbar icon) and drag over any text
   • Local Tesseract.js WebAssembly OCR — works offline, no account needed
   • Keep Line Breaks mode for code & lists + last 25 captures saved locally
-  • Minimal opt-in permissions (no <all_urls>)
+  • Minimal opt-in permissions (no broad all-site access)
 
   Support: mahfuzvirtual@gmail.com
   #Shorts #OCR #ChromeExtension #Productivity #OfflineTools #LumoraNex
