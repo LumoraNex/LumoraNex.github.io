@@ -1,0 +1,158 @@
+[
+  {
+    "id": "coinpulse",
+    "name": "CoinPulse",
+    "tagline": "Local-first market & portfolio pulse",
+    "description": "Track your crypto watchlists, allocations, and local notes inside a fast Windows 11 desktop workspace with zero account lock-in.",
+    "platform": "windows",
+    "platformLabel": "Windows 11",
+    "status": "live",
+    "statusLabel": "Live • Microsoft Store",
+    "priceLabel": "Microsoft Store",
+    "isFree": false,
+    "icon": "coinpulse",
+    "highlights": ["Offline portfolio snapshots", "Clean dark/light dashboard", "No account required"],
+    "storeNote": "Add confirmed Microsoft Store URL to links.microsoftStore",
+    "links": {
+      "microsoftStore": null
+    }
+  },
+  {
+    "id": "offline-pdf-image-toolkit",
+    "name": "Offline PDF & Image Toolkit",
+    "tagline": "Merge, split, compress & bulk convert locally",
+    "description": "All-in-one desktop studio for PDF merging, splitting, compression, and bulk image conversion — every file stays strictly on your PC.",
+    "platform": "windows",
+    "platformLabel": "Windows 11",
+    "status": "live",
+    "statusLabel": "Live • Microsoft Store",
+    "priceLabel": "Microsoft Store",
+    "isFree": false,
+    "icon": "pdf",
+    "highlights": ["Merge & split PDFs offline", "Shrink large PDFs fast", "Batch image conversion"],
+    "storeNote": "Add confirmed Microsoft Store URL to links.microsoftStore",
+    "links": {
+      "microsoftStore": null
+    }
+  },
+  {
+    "id": "snappolish",
+    "name": "SnapPolish",
+    "tagline": "Clean screenshots & studio frames in seconds",
+    "description": "Turn raw captures into polished product mockups and presentation-ready graphics locally with crisp padding, shadows, and exports.",
+    "platform": "windows",
+    "platformLabel": "Windows 11",
+    "status": "live",
+    "statusLabel": "Live • Microsoft Store",
+    "priceLabel": "Microsoft Store",
+    "isFree": false,
+    "icon": "snappolish",
+    "highlights": ["Instant background framing", "High-DPI PNG export", "Zero watermark or upload"],
+    "storeNote": "Add confirmed Microsoft Store URL to links.microsoftStore",
+    "links": {
+      "microsoftStore": null
+    }
+  },
+  {
+    "id": "idsheet-offline",
+    "name": "IDSheet Offline",
+    "tagline": "ID card sheets, ICAO passports & exact-KB export",
+    "description": "Crop, enhance, and arrange ID cards and passport photos onto printable A4 sheets or exact-KB portal files without ever uploading sensitive scans.",
+    "platform": "windows",
+    "platformLabel": "Windows 11",
+    "status": "live",
+    "statusLabel": "Live • Microsoft Store",
+    "priceLabel": "599.00৳ • Free Trial",
+    "isFree": false,
+    "icon": "idsheet",
+    "highlights": ["Front/back ID print sheets", "ICAO passport photo grid", "Exact-KB portal export"],
+    "storeNote": "Add confirmed Microsoft Store URL to links.microsoftStore",
+    "links": {
+      "microsoftStore": null
+    }
+  },
+  {
+    "id": "docktray-offline-shelf",
+    "name": "DockTray Offline Shelf",
+    "tagline": "Floating Windows shelf for instant drag & drop",
+    "description": "Keep frequently used files, snippets, and pinned folders docked subtly at your screen edge for one-click access while multitasking.",
+    "platform": "windows",
+    "platformLabel": "Windows 11",
+    "status": "launching-soon",
+    "statusLabel": "Launching Soon",
+    "priceLabel": "$4.99 planned • 7-day trial",
+    "isFree": false,
+    "icon": "docktray",
+    "highlights": ["Edge-dock floating shelf", "Pinned quick access", "One-click file actions"],
+    "storeNote": "Microsoft Store submission upcoming — update status & URL when live",
+    "links": {
+      "microsoftStore": null
+    }
+  },
+  {
+    "id": "markcast-offline",
+    "name": "MarkCast Offline",
+    "tagline": "Clean local Markdown & presentation studio",
+    "description": "Write, preview, and cast structured Markdown documents and decks directly from your Windows machine with zero cloud sync required.",
+    "platform": "windows",
+    "platformLabel": "Windows 11",
+    "status": "launching-soon",
+    "statusLabel": "Launching Soon",
+    "priceLabel": "$4.99 planned • 7-day trial",
+    "isFree": false,
+    "icon": "markcast",
+    "highlights": ["Local Markdown workspace", "Clean presentation mode", "Offline export workflows"],
+    "storeNote": "Microsoft Store submission upcoming — update status & URL when live",
+    "links": {
+      "microsoftStore": null
+    }
+  },
+  {
+    "id": "snaptext-offline-ocr",
+    "name": "SnapText Offline OCR",
+    "tagline": "Snip & extract text directly in your browser",
+    "description": "Capture any region on a web page or PDF preview and copy clean text using offline OCR — complete with light/dark popup history.",
+    "platform": "extension",
+    "platformLabel": "Chrome & Edge",
+    "status": "live",
+    "statusLabel": "Free Extension",
+    "priceLabel": "Free",
+    "isFree": true,
+    "icon": "snaptext",
+    "highlights": ["On-device OCR snip overlay", "Local extraction history", "Zero page data uploaded"],
+    "storeNote": "Confirm public Chrome/Edge listing URLs before announcing if still in review",
+    "ids": {
+      "chromeWebStoreId": "gmmmlgofdajbdkldidpjigkgacomdgch",
+      "edgeAddonsId": "0RDCKDLTTP4C"
+    },
+    "links": {
+      "chromeWebStore": null,
+      "edgeAddons": null,
+      "gist": "https://gist.github.com/LumoraNex/fc1da62a70b96f6d2b85d84499729c5c"
+    }
+  },
+  {
+    "id": "quickfill-offline",
+    "name": "QuickFill Offline",
+    "tagline": "Private local form autofill & text snippets",
+    "description": "Fill repetitive browser forms and insert saved templates in one click using encrypted local browser storage — never synced to third-party servers.",
+    "platform": "extension",
+    "platformLabel": "Chrome & Edge",
+    "status": "live",
+    "statusLabel": "Free Extension",
+    "priceLabel": "Free",
+    "isFree": true,
+    "icon": "quickfill",
+    "highlights": ["100% local browser storage", "Reusable form profiles", "Instant one-click fill"],
+    "storeNote": "Confirm public Chrome/Edge listing URLs before announcing if still in review",
+    "ids": {
+      "chromeWebStoreId": "lidllaneaejlciphblackdhagkmoegne",
+      "edgeAddonsId": "0RDCK9R6TPXLCRX"
+    },
+    "links": {
+      "chromeWebStore": null,
+      "edgeAddons": null,
+      "gist": "https://gist.github.com/LumoraNex/480ced337ff2bc411ab1c9cd035ffb8f"
+    }
+  }
+]
