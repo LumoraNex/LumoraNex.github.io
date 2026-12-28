@@ -7,28 +7,21 @@ const __dirname = path.dirname(__filename);
 const ROOT_DIR = path.resolve(__dirname, '..');
 
 const SCHEDULE_PATH = path.join(ROOT_DIR, 'promo', 'schedule-30-days.json');
-const PRODUCTS_PATH = path.join(ROOT_DIR, 'site', 'src', 'data', 'products.json');
 const OUT_DIR = path.join(ROOT_DIR, 'promo', 'buffer-batches');
 
-const HUB_ORIGIN = 'https://lumoranex.github.io';
+const OG_IMAGE_URL = 'https://lumoranex.github.io/og-image.png';
 const DEFAULT_TIME = '10:00'; // Asia/Dhaka (+06:00), zero-padded 24-hr
 const MAX_ROWS_PER_BATCH = 10;
 
-// Map promo product labels -> products.json id for direct hosted media URLs
-const PRODUCT_SLUG_MAP = {
-  'LumoraNex Ecosystem': 'og-image',
-  CoinPulse: 'coinpulse',
-  'Offline PDF & Image Toolkit': 'offline-pdf-image-toolkit',
-  SnapPolish: 'snappolish',
-  'IDSheet Offline': 'idsheet-offline',
-  'DockTray Offline Shelf': 'docktray-offline-shelf',
-  'MarkCast Offline': 'markcast-offline',
-  'SnapText Offline OCR': 'snaptext-offline-ocr',
-  'QuickFill Offline': 'quickfill-offline',
-};
-
-// Channels managed by Buffer CSV Bulk Upload (Meta Suite handles FB/IG; Reddit is manual)
-const BUFFER_CHANNELS = ['X', 'LinkedIn'];
+// All 3 connected Buffer Free channels:
+// 1. mahfuzvirtual (X)
+// 2. MAHFUZUR RAHMAN Shanto (LinkedIn personal)
+// 3. Virtual Tech (Facebook Page)
+const BUFFER_CHANNELS = [
+  { key: 'X', slug: 'x' },
+  { key: 'LinkedIn', slug: 'linkedin' },
+  { key: 'Facebook', slug: 'facebook-virtual-tech' },
+];
 
 function escapeCsv(value) {
   const str = value == null ? '' : String(value);
@@ -38,36 +31,26 @@ function escapeCsv(value) {
   return str;
 }
 
-function resolveImageUrl(entry, productsById) {
+function resolveImageUrl(entry) {
   const media = entry.mediaPath ? String(entry.mediaPath) : '';
-  // Buffer CSV Bulk Upload supports single direct image URL only (no .mp4 videos)
+  // Buffer Bulk Upload CSV accepts direct public .jpg/.jpeg/.png (<5MB) only — NO .webp, NO .mp4.
   if (media.toLowerCase().endsWith('.mp4')) {
     return '';
   }
-
-  const slug = PRODUCT_SLUG_MAP[entry.product];
-  if (slug === 'og-image') {
-    return `${HUB_ORIGIN}/og-image.png`;
+  if (entry.product === 'LumoraNex Ecosystem') {
+    return OG_IMAGE_URL;
   }
-  const prod = slug ? productsById.get(slug) : null;
-  if (prod && prod.screenshots && prod.screenshots.length > 0) {
-    const rel = prod.screenshots[0].src.replace(/^\.\//, '');
-    return `${HUB_ORIGIN}/${rel}`;
-  }
+  // Leave app-specific rows blank so crisp local PNG/MP4 media can be attached as Drafts
   return '';
 }
 
-function slugifyChannel(channel) {
-  return channel.toLowerCase().replace(/[^a-z0-9]+/g, '-');
-}
-
-function buildRows(entries, productsById, channel) {
+function buildRows(entries, channelKey) {
   const out = [];
   for (const entry of entries) {
     if (entry.mode !== 'auto') continue;
-    if (!Array.isArray(entry.channels) || !entry.channels.includes(channel)) continue;
+    if (!Array.isArray(entry.channels) || !entry.channels.includes(channelKey)) continue;
     const text = `${entry.copy.trim()}\n\n${entry.ctaUrl}`;
-    const imageUrl = resolveImageUrl(entry, productsById);
+    const imageUrl = resolveImageUrl(entry);
     const tag = `day${String(entry.day).padStart(2, '0')}`;
     const postingTime = `${entry.date} ${DEFAULT_TIME}`;
     out.push({
@@ -83,20 +66,25 @@ function buildRows(entries, productsById, channel) {
 }
 
 function writeBatchCsv(filePath, rows) {
+  // UTF-8 with BOM matching Buffer's official downloadable template
   const headers = ['Text', 'Image URL', 'Tags', 'Posting Time'];
-  const lines = [headers.join(',')];
+  const lines = [headers.map(escapeCsv).join(',')];
   for (const row of rows) {
     lines.push(headers.map((h) => escapeCsv(row[h])).join(','));
   }
-  fs.writeFileSync(filePath, `${lines.join('\n')}\n`, 'utf8');
+  fs.writeFileSync(filePath, `\uFEFF${lines.join('\n')}\n`, 'utf8');
 }
 
 function main() {
   const schedule = JSON.parse(fs.readFileSync(SCHEDULE_PATH, 'utf8'));
-  const products = JSON.parse(fs.readFileSync(PRODUCTS_PATH, 'utf8'));
-  const productsById = new Map(products.map((p) => [p.id, p]));
-
   fs.mkdirSync(OUT_DIR, { recursive: true });
+
+  // Clean old batch CSVs before regenerating so no stale files remain
+  for (const file of fs.readdirSync(OUT_DIR)) {
+    if (file.endsWith('.csv')) {
+      fs.unlinkSync(path.join(OUT_DIR, file));
+    }
+  }
 
   const windows = [
     { name: 'batch1-days01-14', minDay: 1, maxDay: 14 },
@@ -104,33 +92,33 @@ function main() {
   ];
 
   const summary = [];
-  for (const channel of BUFFER_CHANNELS) {
-    const chSlug = slugifyChannel(channel);
+  for (const { key, slug } of BUFFER_CHANNELS) {
     for (const win of windows) {
       const subset = schedule.filter((e) => e.day >= win.minDay && e.day <= win.maxDay);
-      const rows = buildRows(subset, productsById, channel);
+      const rows = buildRows(subset, key);
       for (let i = 0; i < rows.length; i += MAX_ROWS_PER_BATCH) {
         const chunk = rows.slice(i, i + MAX_ROWS_PER_BATCH);
         const partIdx = Math.floor(i / MAX_ROWS_PER_BATCH) + 1;
         const partSuffix = rows.length > MAX_ROWS_PER_BATCH ? `-part${partIdx}` : '';
-        const filename = `${chSlug}-${win.name}${partSuffix}.csv`;
+        const filename = `${slug}-${win.name}${partSuffix}.csv`;
         const outPath = path.join(OUT_DIR, filename);
         writeBatchCsv(outPath, chunk);
         summary.push({
           filename,
-          channel,
+          channel: key,
           rows: chunk.length,
           range: `${chunk[0].date} .. ${chunk[chunk.length - 1].date}`,
-          blankImageRows: chunk.filter((r) => !r['Image URL']).length,
+          ogRows: chunk.filter((r) => Boolean(r['Image URL'])).length,
+          blankRows: chunk.filter((r) => !r['Image URL']).length,
         });
       }
     }
   }
 
-  console.log('Generated Buffer CSV batches:');
+  console.log('Generated Buffer CSV batches (UTF-8 BOM, no .webp URLs):');
   for (const s of summary) {
     console.log(
-      `  - ${s.filename} | ${s.channel} | ${s.rows} rows (${s.range}) | blank image (video/draft): ${s.blankImageRows}`,
+      `  - ${s.filename} | ${s.channel} | ${s.rows} rows (${s.range}) | og-image: ${s.ogRows} | blank (draft/media): ${s.blankRows}`,
     );
   }
 }
