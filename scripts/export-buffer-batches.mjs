@@ -51,14 +51,13 @@ function buildRows(entries, channelKey) {
     if (!Array.isArray(entry.channels) || !entry.channels.includes(channelKey)) continue;
     const text = `${entry.copy.trim()}\n\n${entry.ctaUrl}`;
     const imageUrl = resolveImageUrl(entry);
-    const tag = `day${String(entry.day).padStart(2, '0')}`;
     const postingTime = `${entry.date} ${DEFAULT_TIME}`;
     out.push({
       day: entry.day,
       date: entry.date,
       Text: text,
       'Image URL': imageUrl,
-      Tags: tag,
+      Tags: '',
       'Posting Time': postingTime,
     });
   }
