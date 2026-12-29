@@ -158,9 +158,9 @@
     "description": "Write, preview, and cast structured Markdown documents and decks directly from your Windows machine with zero cloud sync required.",
     "platform": "windows",
     "platformLabel": "Windows 11",
-    "status": "launching-soon",
-    "statusLabel": "Coming Soon",
-    "priceLabel": "$4.99 planned • 7-Day Trial",
+    "status": "live",
+    "statusLabel": "Live",
+    "priceLabel": "599.00৳ • Free Trial",
     "isFree": false,
     "logo": "./media/markcast-offline/logo.webp",
     "thumb": "./media/markcast-offline/thumb-01.webp",
@@ -172,12 +172,11 @@
       { "src": "./media/markcast-offline/shot-05.webp", "alt": "MarkCast Offline shortcuts and quick guide" }
     ],
     "highlights": ["Local Markdown studio", "Presentation mode", "Offline exports"],
-    "storeNote": "Partner Center draft reserved (9PN3NF6L5R0G) — not yet submitted.",
     "ids": {
       "microsoftStoreId": "9PN3NF6L5R0G"
     },
     "storeUrls": {
-      "microsoftStore": null,
+      "microsoftStore": "https://apps.microsoft.com/detail/9PN3NF6L5R0G",
       "chromeWebStore": null,
       "edgeAddons": null
     },

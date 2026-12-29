@@ -73,7 +73,7 @@
 ## 3. Day 17 — Thu, Jan 14, 2027 | `MarkCast Offline`
 
 - **Video File:** `D:\LumoraNexHub\promo\videos\markcast-offline-demo.mp4`
-- **Schedule:** `2027-01-14` at `19:00` (`Asia/Dhaka +06:00`)
+- **Schedule:** `2027-01-14` at `19:00` (`Asia/Dhaka +06:00`) — `https://youtube.com/shorts/JbmSRLE-PAM`
 - **Title:**
   ```text
   Draw Live on Windows 11 Screens During Zoom & Meet Calls #Shorts
@@ -83,6 +83,7 @@
   Still waving your mouse in circles while sharing your screen? MarkCast Offline gives Windows 11 presenters live annotations, auto-fade ink, a dot-grid whiteboard, cursor spotlight, and a break timer — 100% offline.
 
   Get MarkCast Offline & all 8 LumoraNex apps: https://lumoranex.github.io/?utm_source=youtube&utm_medium=short&utm_campaign=markcast
+  Microsoft Store: https://apps.microsoft.com/detail/9PN3NF6L5R0G
   Privacy Policy: https://gist.github.com/LumoraNex/7c8a6c5bd74f49c2e906c200a103e974
 
   KEY SHORTCUTS
@@ -92,7 +93,7 @@
   • Ctrl+Alt+B — Break Timer with chime
   • Ctrl+Alt+X — 1-click PNG Snapshot export
 
-  One-time purchase, zero cloud, zero subscriptions, zero telemetry.
+  One-time purchase ($4.99 USD / 599.00৳) with Free trial — zero cloud, zero subscriptions, zero telemetry.
   Support: mahfuzvirtual@gmail.com
   #Shorts #Windows11 #ScreenAnnotation #Presentations #OnlineTeaching #LumoraNex
   ```
@@ -100,4 +101,4 @@
   ```text
   markcast offline, draw on screen windows 11, screen annotation tool, presentify alternative windows, epic pen alternative, zoom annotation tool, live whiteboard windows 11, cursor spotlight, teacher presentation tools, lumoranex
   ```
-  *(Note: `https://apps.microsoft.com/detail/9PN3NF6L5R0G` is intentionally omitted until Microsoft Store certification completes and returns HTTP 200 live.)*
+  *(Verified live on Microsoft Store `2026-12-29` — `599.00৳` BD / `$4.99` US + `Free trial`.)*
