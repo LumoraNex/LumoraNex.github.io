@@ -39,15 +39,15 @@ describe('LumoraNex catalog, media & promo schedule', () => {
   it('verifies every referenced logo, thumb, and screenshot exists in site/public', () => {
     for (const p of products) {
       if (p.logo) {
-        const rel = p.logo.replace(/^\.\//, '');
+        const rel = p.logo.replace(/^\.\//, '').split('?')[0];
         expect(fs.existsSync(path.join(PUBLIC_DIR, rel)), `Missing logo: ${rel}`).toBe(true);
       }
       if (p.thumb) {
-        const rel = p.thumb.replace(/^\.\//, '');
+        const rel = p.thumb.replace(/^\.\//, '').split('?')[0];
         expect(fs.existsSync(path.join(PUBLIC_DIR, rel)), `Missing thumb: ${rel}`).toBe(true);
       }
       for (const shot of p.screenshots) {
-        const rel = shot.src.replace(/^\.\//, '');
+        const rel = shot.src.replace(/^\.\//, '').split('?')[0];
         expect(fs.existsSync(path.join(PUBLIC_DIR, rel)), `Missing shot: ${rel}`).toBe(true);
         expect(shot.alt.trim().length).toBeGreaterThan(0);
       }
