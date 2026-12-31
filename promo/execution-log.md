@@ -42,8 +42,9 @@
 
 ## 4. Ecosystem Status: **8/8 LIVE**
 
-- **Live Rollout (`2026-12-29`):**
-  - **`MarkCast Offline`:** MS Store **`9PN3NF6L5R0G`** — **LIVE** (`599.00৳` BD / `$4.99` US + `Free trial`, `https://apps.microsoft.com/detail/9PN3NF6L5R0G`)
+- **Live Rollout (`2026-12-29` – `2027-01-01`):**
+  - **`MarkCast Offline`:** MS Store **`9PN3NF6L5R0G`** — **LIVE** (`599.00৳` BD / `$4.99` US + `Free trial`, `https://apps.microsoft.com/detail/9PN3NF6L5R0G`). Hub copy & `#workflows` **Present & Record** card updated to live screen annotation / whiteboard / spotlight / break timer wording.
+  - **`CoinPulse v2.2.0.0`:** MS Store **`9NHCQN96ZMP3`** — **LIVE** (`969.00৳` BD / `$7.99` US + `Free trial`, `398.7 MB`, updated `12/31/2026`, `Windows 10 19041+`). Updated `products.json`, swapped in 5 crisp `v2.2.0.0` WebP screenshots + logo from `D:\CoinPulseNext\store-assets\`, and moved CoinPulse into its own **`Markets & Tracking`** card in `#workflows`. *(Note: Microsoft Store listing text still displays stale Submission 1 copy — `floating desktop ticker bubble`, `CoinPulse Pro license key`, `In-App Purchases` badge — refresh in Partner Center separately.)*
 - **Daily Toast:** `LumoraNexDailyPromo` registered daily at **`09:30 AM`** local time.
 - **Reddit Drafts (manual only):** `promo/reddit-drafts.md` (Day 3 `SnapText`, Day 9 `QuickFill`).
 - **Missing (Office PC only):** `D:\QuickFillOffline\store-assets\quickfill-offline-demo.mp4` + `v1.0.1` icon update.

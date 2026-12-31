@@ -23,8 +23,8 @@ const PAIRINGS = [
     id: 'present-record',
     title: 'Present & Record',
     description:
-      'Draft docs or decks offline, frame crisp screenshots with privacy blur, and keep assets docked at your edge.',
-    productIds: ['snappolish', 'docktray-offline-shelf', 'markcast-offline'],
+      'Annotate live calls with spotlight & whiteboard, polish screenshots with privacy blur, and keep assets docked at your edge.',
+    productIds: ['markcast-offline', 'snappolish', 'docktray-offline-shelf'],
   },
   {
     id: 'forms-portals',
@@ -37,8 +37,15 @@ const PAIRINGS = [
     id: 'docs-files',
     title: 'Docs & Files',
     description:
-      'Merge, split, compress PDFs and track daily desktop notes/watchlists without touching cloud storage.',
-    productIds: ['offline-pdf-image-toolkit', 'coinpulse', 'docktray-offline-shelf'],
+      'Merge, split, compress PDFs, batch-convert images, and stage files cleanly without touching cloud storage.',
+    productIds: ['offline-pdf-image-toolkit', 'docktray-offline-shelf', 'idsheet-offline'],
+  },
+  {
+    id: 'markets-tracking',
+    title: 'Markets & Tracking',
+    description:
+      'Monitor Binance Spot & USDⓈ-M Futures, TradingView charts, RSI/MACD panels, and a local FIFO/LIFO/WAC SQLite ledger.',
+    productIds: ['coinpulse'],
   },
 ];
 
@@ -59,7 +66,7 @@ export const WorkflowsSection: React.FC<WorkflowsSectionProps> = ({
         </h2>
       </div>
 
-      <div className="grid grid-cols-1 gap-5 md:grid-cols-3">
+      <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {PAIRINGS.map((pair) => {
           const pairedProducts = pair.productIds
             .map((id) => byId.get(id))

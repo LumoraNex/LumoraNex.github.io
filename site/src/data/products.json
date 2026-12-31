@@ -2,23 +2,24 @@
   {
     "id": "coinpulse",
     "name": "CoinPulse",
-    "tagline": "Local-first market & portfolio pulse",
-    "description": "Track crypto watchlists, allocations, price alerts, and local notes inside a fast Windows 11 desktop workspace with zero account lock-in.",
+    "tagline": "Read-only crypto market viewer & local SQLite portfolio tracker",
+    "description": "CoinPulse v2.2.0.0: Electron 45 / React 19 / TradingView Lightweight Charts desktop market viewer & local SQLite portfolio tracker for Windows 10 (19041+) / 11 — Binance Spot & USDⓈ-M Futures, 11-timeframe screener (15m–3M), unified FIFO/LIFO/WAC ledger, multi-tab charting with drawing tools and standalone RSI (14) / MACD (12, 26, 9) oscillator panels, Desktop/Telegram/SMTP alerts, and optional read-only API key sync (30-min auto-sync off by default). Support: support.coinpulse@gmail.com",
     "platform": "windows",
-    "platformLabel": "Windows 11",
+    "platformLabel": "Windows 10/11",
     "status": "live",
     "statusLabel": "Live",
-    "priceLabel": "Microsoft Store",
+    "priceLabel": "969.00৳ • $7.99 • Free Trial",
     "isFree": false,
     "logo": "./media/coinpulse/logo.webp",
     "thumb": "./media/coinpulse/thumb-01.webp",
     "screenshots": [
-      { "src": "./media/coinpulse/shot-01.webp", "alt": "CoinPulse local portfolio overview" },
-      { "src": "./media/coinpulse/shot-02.webp", "alt": "CoinPulse price chart view" },
-      { "src": "./media/coinpulse/shot-03.webp", "alt": "CoinPulse watchlist tracker" },
-      { "src": "./media/coinpulse/shot-04.webp", "alt": "CoinPulse local price alerts" }
+      { "src": "./media/coinpulse/shot-01.webp", "alt": "CoinPulse v2.2.0.0 markets screener in light mode" },
+      { "src": "./media/coinpulse/shot-02.webp", "alt": "CoinPulse TradingView charting terminal with RSI & MACD" },
+      { "src": "./media/coinpulse/shot-03.webp", "alt": "CoinPulse unified FIFO/LIFO/WAC SQLite portfolio ledger" },
+      { "src": "./media/coinpulse/shot-04.webp", "alt": "CoinPulse Desktop, Telegram & SMTP alerts manager" },
+      { "src": "./media/coinpulse/shot-05.webp", "alt": "CoinPulse markets screener in dark mode" }
     ],
-    "highlights": ["Offline portfolio snapshots", "Watchlists & alerts", "No account required"],
+    "highlights": ["Binance Spot & USDⓈ-M Futures", "FIFO/LIFO/WAC SQLite ledger", "TradingView charts & RSI/MACD"],
     "ids": {
       "microsoftStoreId": "9NHCQN96ZMP3"
     },
@@ -154,13 +155,13 @@
   {
     "id": "markcast-offline",
     "name": "MarkCast Offline",
-    "tagline": "Clean local Markdown & presentation studio",
-    "description": "Write, preview, and cast structured Markdown documents and decks directly from your Windows machine with zero cloud sync required.",
+    "tagline": "Live screen annotation, whiteboard & spotlight studio",
+    "description": "Draw live over Windows 11 apps with auto-fade ink, a 10-page dot-grid whiteboard/blackboard, cursor spotlight, laser pointer, break timer, and 1-click PNG snapshots — 100% offline.",
     "platform": "windows",
     "platformLabel": "Windows 11",
     "status": "live",
     "statusLabel": "Live",
-    "priceLabel": "599.00৳ • Free Trial",
+    "priceLabel": "599.00৳ • $4.99 • Free Trial",
     "isFree": false,
     "logo": "./media/markcast-offline/logo.webp",
     "thumb": "./media/markcast-offline/thumb-01.webp",
@@ -171,7 +172,7 @@
       { "src": "./media/markcast-offline/shot-04.webp", "alt": "MarkCast Offline appearance settings" },
       { "src": "./media/markcast-offline/shot-05.webp", "alt": "MarkCast Offline shortcuts and quick guide" }
     ],
-    "highlights": ["Local Markdown studio", "Presentation mode", "Offline exports"],
+    "highlights": ["Live draw & auto-fade ink", "10-page dot-grid whiteboard", "Spotlight & break timer"],
     "ids": {
       "microsoftStoreId": "9PN3NF6L5R0G"
     },
