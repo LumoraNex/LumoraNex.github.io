@@ -10,14 +10,14 @@
     "statusLabel": "Live",
     "priceLabel": "969.00৳ • $7.99 • Free Trial",
     "isFree": false,
-    "logo": "./media/coinpulse/logo.webp?v=220",
-    "thumb": "./media/coinpulse/thumb-01.webp?v=220",
+    "logo": "./media/coinpulse/logo.webp?v=221",
+    "thumb": "./media/coinpulse/thumb-01.webp?v=221",
     "screenshots": [
-      { "src": "./media/coinpulse/shot-01.webp?v=220", "alt": "CoinPulse v2.2.0.0 markets screener in light mode" },
-      { "src": "./media/coinpulse/shot-02.webp?v=220", "alt": "CoinPulse TradingView charting terminal with RSI & MACD" },
-      { "src": "./media/coinpulse/shot-03.webp?v=220", "alt": "CoinPulse unified FIFO/LIFO/WAC SQLite portfolio ledger" },
-      { "src": "./media/coinpulse/shot-04.webp?v=220", "alt": "CoinPulse Desktop, Telegram & SMTP alerts manager" },
-      { "src": "./media/coinpulse/shot-05.webp?v=220", "alt": "CoinPulse markets screener in dark mode" }
+      { "src": "./media/coinpulse/shot-01.webp?v=221", "alt": "CoinPulse — Your Complete Crypto & Stock Market Companion" },
+      { "src": "./media/coinpulse/shot-02.webp?v=221", "alt": "CoinPulse TradingView charting terminal with RSI & MACD" },
+      { "src": "./media/coinpulse/shot-03.webp?v=221", "alt": "CoinPulse unified FIFO/LIFO/WAC SQLite portfolio ledger" },
+      { "src": "./media/coinpulse/shot-04.webp?v=221", "alt": "CoinPulse Desktop, Telegram & SMTP alerts manager" },
+      { "src": "./media/coinpulse/shot-05.webp?v=221", "alt": "CoinPulse markets screener in dark mode" }
     ],
     "highlights": ["Binance Spot & USDⓈ-M Futures", "FIFO/LIFO/WAC SQLite ledger", "TradingView charts & RSI/MACD"],
     "ids": {
